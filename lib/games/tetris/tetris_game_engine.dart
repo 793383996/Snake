@@ -399,7 +399,8 @@ class TetrisGameEngine extends FlameGame with ChangeNotifier {
 
     // 绘制游戏板边框 - 使用更明亮的边框
     final borderPaint = Paint()
-      ..color = Colors.blue.withOpacity(0.8)
+      ..color =
+          Colors.blue.withValues(alpha: 0.9) // 与game_renderer.dart保持一致的边框不透明度
       ..style = PaintingStyle.stroke
       ..strokeWidth = 2;
     canvas.drawRect(

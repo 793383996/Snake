@@ -1,5 +1,4 @@
 import 'package:flame/game.dart';
-import 'package:flame/components.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'dart:math';
@@ -9,7 +8,7 @@ class SnakeGameEngine extends FlameGame {
   Vector2? _foodPosition;
   List<Vector2> _snakeBody = [];
   Vector2 _direction = Vector2(1, 0);
-  double _cellSize = 20.0;
+  final double _cellSize = 20.0;
   int _score = 0;
   bool _isPaused = false;
   
@@ -166,10 +165,12 @@ class SnakeGameEngine extends FlameGame {
     }
   }
   
+  @override
   void pauseEngine() {
     _isPaused = true;
   }
   
+  @override
   void resumeEngine() {
     _isPaused = false;
   }
@@ -241,7 +242,7 @@ class SnakeGameEngine extends FlameGame {
     }
     
     // 绘制分数
-    final textStyle = TextStyle(
+    const textStyle = TextStyle(
       color: Colors.white,
       fontSize: 24,
       fontWeight: FontWeight.bold,

@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flame/game.dart';
-import 'package:flame/components.dart';
 import '../base_game_widget.dart';
 import 'snake_game_engine.dart';
 
@@ -101,15 +100,15 @@ class _SnakeGameWidgetState extends BaseGameState<SnakeGameWidget> {
           child: Shortcuts(
             shortcuts: {
               // 方向键
-              LogicalKeySet(LogicalKeyboardKey.arrowUp): _MoveUpIntent(),
-              LogicalKeySet(LogicalKeyboardKey.arrowDown): _MoveDownIntent(),
-              LogicalKeySet(LogicalKeyboardKey.arrowLeft): _MoveLeftIntent(),
-              LogicalKeySet(LogicalKeyboardKey.arrowRight): _MoveRightIntent(),
+              LogicalKeySet(LogicalKeyboardKey.arrowUp): const _MoveUpIntent(),
+              LogicalKeySet(LogicalKeyboardKey.arrowDown): const _MoveDownIntent(),
+              LogicalKeySet(LogicalKeyboardKey.arrowLeft): const _MoveLeftIntent(),
+              LogicalKeySet(LogicalKeyboardKey.arrowRight): const _MoveRightIntent(),
               // WASD键
-              LogicalKeySet(LogicalKeyboardKey.keyW): _MoveUpIntent(),
-              LogicalKeySet(LogicalKeyboardKey.keyS): _MoveDownIntent(),
-              LogicalKeySet(LogicalKeyboardKey.keyA): _MoveLeftIntent(),
-              LogicalKeySet(LogicalKeyboardKey.keyD): _MoveRightIntent(),
+              LogicalKeySet(LogicalKeyboardKey.keyW): const _MoveUpIntent(),
+              LogicalKeySet(LogicalKeyboardKey.keyS): const _MoveDownIntent(),
+              LogicalKeySet(LogicalKeyboardKey.keyA): const _MoveLeftIntent(),
+              LogicalKeySet(LogicalKeyboardKey.keyD): const _MoveRightIntent(),
             },
             child: Actions(
               actions: {

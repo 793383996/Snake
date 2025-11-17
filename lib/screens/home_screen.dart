@@ -41,9 +41,9 @@ class HomeScreen extends StatelessWidget {
                     ],
                   ),
                 ),
-                child: Column(
+                child: const Column(
                   children: [
-                    const Text(
+                    Text(
                       '🎮 欢迎来到游戏合集',
                       style: TextStyle(
                         fontSize: 24,
@@ -51,8 +51,8 @@ class HomeScreen extends StatelessWidget {
                         color: Colors.white,
                       ),
                     ),
-                    const SizedBox(height: 8),
-                    const Text(
+                    SizedBox(height: 8),
+                    Text(
                       '探索经典游戏，享受游戏乐趣',
                       style: TextStyle(
                         fontSize: 16,

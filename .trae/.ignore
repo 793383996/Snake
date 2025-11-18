@@ -1,0 +1,114 @@
+# 构建文件夹
+build/
+.dart_tool/
+.gradle/
+android/build/
+ios/build/
+web/build/
+windows/build/
+linux/build/
+macos/build/
+
+# 临时文件和缓存
+*.tmp
+*.temp
+.cache/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# IDE相关配置
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.iml
+*.ipr
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Desktop.ini
+
+# 日志和报告
+*.log
+logs/
+coverage/
+report/
+build_log.txt
+
+# 环境变量和密钥
+.env
+.env.*
+!.env.example
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# 包管理器文件
+node_modules/
+pubspec.lock
+Podfile.lock
+
+# 其他忽略项
+*.bak
+*.old
+*.orig
+*.rej
+*.patch
+
+# 语言特定文件
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.so
+*.dll
+*.exe
+*.o
+*.a
+*.out
+*.app
+
+# Flutter特定
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+
+# 测试相关
+*.test
+*.spec
+*.spec.js
+
+# 版本控制
+.git/
+.svn/
+.hg/
+
+# 压缩文件
+*.zip
+*.tar.gz
+*.tar.bz2
+*.7z
+*.rar
+
+# 数据库文件
+*.db
+*.sqlite
+*.sql
+*.db-journal

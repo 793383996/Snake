@@ -1,6 +1,179 @@
+# 项目许可证
+
+## Snake 游戏合集应用
+
+### 主要许可证
+Snake 游戏合集应用采用 Apache License 2.0 许可证发布：
+
                                  Apache License
                            Version 2.0, January 2004
                         http://www.apache.org/licenses/
+
+## 使用的开源库许可证信息
+
+### 1. Flutter
+- 版本: 包含在SDK中
+- 许可证: BSD 3-Clause License
+- 项目地址: https://flutter.dev
+- 版权所有: Google Inc.
+
+### 2. Flame
+- 版本: ^1.30.1
+- 许可证: MIT License
+- 项目地址: https://github.com/flame-engine/flame
+- 版权所有: Flame Engine Contributors
+
+### 3. Flame Audio
+- 版本: ^2.10.1
+- 许可证: MIT License
+- 项目地址: https://github.com/flame-engine/flame_audio
+- 版权所有: Flame Engine Contributors
+
+### 4. GetX
+- 版本: ^4.6.6
+- 许可证: MIT License
+- 项目地址: https://github.com/jonataslaw/getx
+- 版权所有: Jonny Borges
+
+### 5. Shared Preferences
+- 版本: ^2.2.2
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/flutter/packages/tree/main/packages/shared_preferences
+- 版权所有: The Flutter Authors
+
+### 6. Hive
+- 版本: ^2.2.3
+- 许可证: MIT License
+- 项目地址: https://github.com/hivedb/hive
+- 版权所有: Simon Leier
+
+### 7. Hive Flutter
+- 版本: ^1.1.0
+- 许可证: MIT License
+- 项目地址: https://github.com/hivedb/hive
+- 版权所有: Simon Leier
+
+### 8. Dio
+- 版本: ^5.4.0
+- 许可证: MIT License
+- 项目地址: https://github.com/cfug/dio
+- 版权所有: Flutter China Community
+
+### 9. Cached Network Image
+- 版本: ^3.3.1
+- 许可证: MIT License
+- 项目地址: https://github.com/Baseflow/flutter_cached_network_image
+- 版权所有: Baseflow B.V.
+
+### 10. Flutter Cache Manager
+- 版本: ^3.3.1
+- 许可证: MIT License
+- 项目地址: https://github.com/Baseflow/flutter_cache_manager
+- 版权所有: Baseflow B.V.
+
+### 11. Image
+- 版本: ^4.1.3
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/brendan-duncan/image
+- 版权所有: Brendan Duncan
+
+### 12. Flutter SVG
+- 版本: ^2.0.9
+- 许可证: MIT License
+- 项目地址: https://github.com/dnfield/flutter_svg
+- 版权所有: Dan Field
+
+### 13. Flutter Animate
+- 版本: ^4.5.0
+- 许可证: MIT License
+- 项目地址: https://github.com/gskinnerTeam/flutter_animate
+- 版权所有: GSkinner LLC
+
+### 14. Shimmer
+- 版本: ^3.0.0
+- 许可证: MIT License
+- 项目地址: https://github.com/hnvn/flutter_shimmer
+- 版权所有: Hung Nguyen
+
+### 15. Flutter Staggered Animations
+- 版本: ^1.1.1
+- 许可证: MIT License
+- 项目地址: https://github.com/mobiten/flutter_staggered_animations
+- 版权所有: mobiten
+
+### 16. Cupertino Icons
+- 版本: ^1.0.6
+- 许可证: MIT License
+- 项目地址: https://github.com/flutter/packages/tree/main/packages/cupertino_icons
+- 版权所有: The Flutter Authors
+
+### 17. Freezed Annotation
+- 版本: ^2.4.1
+- 许可证: MIT License
+- 项目地址: https://github.com/rrousselGit/freezed
+- 版权所有: Remi Rousselet
+
+### 18. JSON Annotation
+- 版本: ^4.8.1
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/dart-lang/json_serializable
+- 版权所有: Dart Team
+
+### 19. Path Provider
+- 版本: ^2.1.1
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/flutter/packages/tree/main/packages/path_provider
+- 版权所有: The Flutter Authors
+
+### 20. Collection
+- 版本: ^1.18.0
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/dart-lang/collection
+- 版权所有: Dart Team
+
+### 21. Intl
+- 版本: ^0.19.0
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/dart-lang/intl
+- 版权所有: Dart Team
+
+### 22. Logger
+- 版本: ^2.0.2+1
+- 许可证: MIT License
+- 项目地址: https://github.com/leisim/logger
+- 版权所有: Simon Leier
+
+### 23. UUID
+- 版本: ^4.3.3
+- 许可证: MIT License
+- 项目地址: https://github.com/Daegalus/dart-uuid
+- 版权所有: Yulian Kuncheff
+
+## 开发依赖
+
+### 24. Flutter Test
+- 版本: 包含在SDK中
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/flutter/flutter
+- 版权所有: The Flutter Authors
+
+### 25. Flutter Lints
+- 版本: ^3.0.1
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/flutter/packages/tree/main/packages/flutter_lints
+- 版权所有: The Flutter Authors
+
+### 26. JSON Serializable
+- 版本: ^6.7.1
+- 许可证: BSD 3-Clause License
+- 项目地址: https://github.com/dart-lang/json_serializable
+- 版权所有: Dart Team
+
+### 27. Hive Generator
+- 版本: ^2.0.1
+- 许可证: MIT License
+- 项目地址: https://github.com/hivedb/hive
+- 版权所有: Simon Leier
 
    TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DISTRIBUTION
 
